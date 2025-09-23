@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-
+//гарно написана робота, але моя порада: замість купи if-блоків можна використовувати switch, візьми це до уваги - 100/100
 class Node {
     public:
     int value;
@@ -11,7 +11,7 @@ class Node {
 
 Node* makelist() {
     int count;
-    cout << "Cunt of elements: ";
+    cout << "Count of elements: ";
     cin >> count;
 
     Node* head = nullptr;
